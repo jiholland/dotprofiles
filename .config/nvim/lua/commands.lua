@@ -6,7 +6,3 @@ vim.api.nvim_create_autocmd("TextYankPost", {
   end,
   desc = "Briefly highlight yanked text."
 })
-
-vim.api.nvim_create_user_command("PackUpdate", function()
-  require("vim.pack").update()
-end, { desc = "Update all plugins using vim.pack" })
