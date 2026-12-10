@@ -10,7 +10,6 @@ require("keymaps")
 require("commands")
 
 vim.lsp.enable({
-  "ansible",
   "python"
 })
 
