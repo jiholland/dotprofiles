@@ -6,11 +6,9 @@ Install dotfiles with [Ansible](https://github.com/ansible/ansible):
 ```YAML
 ansible-playbook playbook.yml
 ```
-LSPs for nvim must be installed manually:
+LSP for nvim must be installed manually:
 ```YAML
 pip install pyright
-npm install --prefix ~/.local/npm @ansible/ansible-language-server@latest
-ln -s ~/.local/npm/node_modules/.bin/ansible-language-server ~/.local/bin
 ```
 
 ## Dependencies
