@@ -3,6 +3,9 @@
 # If not running interactively, don't do anything.
 if [ -z "$PS1" ]; then return; fi
 
+# Set maximum number of open file descriptors.
+ulimit -n 8192
+
 # Use vi keybindings, disable terminal bell and update window size after each command.
 set -o vi
 bind "set bell-style none"
