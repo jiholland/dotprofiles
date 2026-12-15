@@ -18,5 +18,4 @@ dot_nvim_files:
   - "lua/keymaps.lua"
   - "lua/options.lua"
   - "lua/plugins.lua"
-  - "lsp/ansible.lua"
   - "lsp/python.lua"
